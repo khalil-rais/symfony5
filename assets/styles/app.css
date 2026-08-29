@@ -98,3 +98,9 @@ h3 {
     text-decoration: none;
     color: #687474;
 }
+.ajax-navigation {
+    margin-top: 2rem;
+}
+.ajax-load-more {
+    border: none;
+}
