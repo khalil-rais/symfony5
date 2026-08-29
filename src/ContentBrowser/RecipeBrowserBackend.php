@@ -65,11 +65,42 @@ class RecipeBrowserBackend implements BackendInterface{
 
     public function search(string $searchText, int $offset = 0, int $limit = 25): iterable
     {
-        return [];
+        $recipes = $this->recipeRepository
+            ->createQueryBuilderOrderedByNewest($searchText)
+            ->setFirstResult($offset)
+            ->setMaxResults($limit)
+            ->getQuery()
+            ->getResult();
+        return array_map(fn(Recipe $recipe) => new RecipeBrowserItem($recipe), $recipes);
     }
 
     public function searchCount(string $searchText): int
     {
-        return 0;
+        return $this->recipeRepository
+            ->createQueryBuilderOrderedByNewest($searchText)
+            ->select('COUNT(recipe.id)')
+            ->getQuery()
+            ->getSingleScalarResult();
     }
+
+    public function searchItems(SearchQuery $searchQuery)
+    {
+        $recipes = $this->recipeRepository
+            ->createQueryBuilderOrderedByNewest($searchQuery->getSearchText())
+            ->setFirstResult($searchQuery->getOffset())
+            ->setMaxResults($searchQuery->getLimit())
+            ->getQuery()
+            ->getResult();
+        return new RecipeBrowserSearchResults($recipes);
+    }
+
+    public function searchItemsCount(SearchQuery $searchQuery)
+    {
+        return $this->recipeRepository
+            ->createQueryBuilderOrderedByNewest($searchQuery->getSearchText())
+            ->select('COUNT(recipe.id)')
+            ->getQuery()
+            ->getSingleScalarResult();
+    }
+
 }
