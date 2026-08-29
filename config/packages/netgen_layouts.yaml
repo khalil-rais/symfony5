@@ -26,3 +26,9 @@ netgen_layouts:
           template: 'nglayouts/frontend/recipe_item.html.twig'
           match:
             item\value_type: 'doctrine_recipe'
+      ajax:
+        # this key is not important
+        latest_recipes_default:
+          template: 'nglayouts/frontend/recipe_item.html.twig'
+          match:
+            item\value_type: 'doctrine_recipe'
