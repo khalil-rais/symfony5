@@ -1,6 +1,7 @@
 <?php
 namespace App\ContentBrowser;
 
+use App\Entity\Recipe;
 use Netgen\ContentBrowser\Backend\BackendInterface;
 use Netgen\ContentBrowser\Item\ItemInterface;
 use Netgen\ContentBrowser\Item\LocationInterface;
@@ -50,6 +51,7 @@ class RecipeBrowserBackend implements BackendInterface{
             ->setMaxResults($limit)
             ->getQuery()
             ->getResult();
+        return array_map(fn(Recipe $recipe) => new RecipeBrowserItem($recipe), $recipes);
     }
 
     public function getSubItemsCount(LocationInterface $location): int
