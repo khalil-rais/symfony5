@@ -4,8 +4,72 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9cdeba2955b3adb759fa26395bb65a0c",
+    "content-hash": "84c2f790203f2c6e53824ad0d5be1411",
     "packages": [
+        {
+            "name": "aptoma/twig-markdown",
+            "version": "3.4.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aptoma/twig-markdown.git",
+                "reference": "849248b26f0079f380e6559017e69114c57ef52a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aptoma/twig-markdown/zipball/849248b26f0079f380e6559017e69114c57ef52a",
+                "reference": "849248b26f0079f380e6559017e69114c57ef52a",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.0|^8.0",
+                "twig/twig": "^2.7.0|^3.0"
+            },
+            "require-dev": {
+                "erusev/parsedown": "^1.6",
+                "guzzlehttp/guzzle": "^7.2",
+                "http-interop/http-factory-guzzle": "^1.0",
+                "knplabs/github-api": "~3.0",
+                "league/commonmark": "~0.5",
+                "michelf/php-markdown": "~1",
+                "php": "^7.2.5|^8.0",
+                "phpunit/phpunit": "~6.0|~5.0|~8.0"
+            },
+            "suggest": {
+                "knplabs/github-api": "Needed for using GitHub's Markdown engine provided through their API.",
+                "michelf/php-markdown": "Original Markdown engine with MarkdownExtra."
+            },
+            "type": "library",
+            "autoload": {
+                "psr-0": {
+                    "Aptoma": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gunnar Lium",
+                    "email": "gunnar@aptoma.com"
+                },
+                {
+                    "name": "Joris Berthelot",
+                    "email": "joris@berthelot.tel"
+                }
+            ],
+            "description": "Twig extension to work with Markdown content",
+            "keywords": [
+                "markdown",
+                "twig"
+            ],
+            "support": {
+                "issues": "https://github.com/aptoma/twig-markdown/issues",
+                "source": "https://github.com/aptoma/twig-markdown/tree/3.4.1"
+            },
+            "abandoned": true,
+            "time": "2021-12-14T11:12:21+00:00"
+        },
         {
             "name": "babdev/pagerfanta-bundle",
             "version": "v3.8.0",
@@ -282,6 +346,291 @@
             "time": "2023-12-20T15:40:13+00:00"
         },
         {
+            "name": "composer/package-versions-deprecated",
+            "version": "1.11.99.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/composer/package-versions-deprecated.git",
+                "reference": "b4f54f74ef3453349c24a845d22392cd31e65f1d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/composer/package-versions-deprecated/zipball/b4f54f74ef3453349c24a845d22392cd31e65f1d",
+                "reference": "b4f54f74ef3453349c24a845d22392cd31e65f1d",
+                "shasum": ""
+            },
+            "require": {
+                "composer-plugin-api": "^1.1.0 || ^2.0",
+                "php": "^7 || ^8"
+            },
+            "replace": {
+                "ocramius/package-versions": "1.11.99"
+            },
+            "require-dev": {
+                "composer/composer": "^1.9.3 || ^2.0@dev",
+                "ext-zip": "^1.13",
+                "phpunit/phpunit": "^6.5 || ^7"
+            },
+            "type": "composer-plugin",
+            "extra": {
+                "class": "PackageVersions\\Installer",
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PackageVersions\\": "src/PackageVersions"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Marco Pivetta",
+                    "email": "ocramius@gmail.com"
+                },
+                {
+                    "name": "Jordi Boggiano",
+                    "email": "j.boggiano@seld.be"
+                }
+            ],
+            "description": "Composer plugin that provides efficient querying for installed package versions (no runtime IO)",
+            "support": {
+                "issues": "https://github.com/composer/package-versions-deprecated/issues",
+                "source": "https://github.com/composer/package-versions-deprecated/tree/1.11.99.5"
+            },
+            "funding": [
+                {
+                    "url": "https://packagist.com",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/composer",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
+                    "type": "tidelift"
+                }
+            ],
+            "abandoned": true,
+            "time": "2022-01-17T14:14:24+00:00"
+        },
+        {
+            "name": "contentful/contentful",
+            "version": "6.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/contentful/contentful.php.git",
+                "reference": "a6b201b26fb8b2df39fa1769e9a7b1ba160821cd"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/contentful/contentful.php/zipball/a6b201b26fb8b2df39fa1769e9a7b1ba160821cd",
+                "reference": "a6b201b26fb8b2df39fa1769e9a7b1ba160821cd",
+                "shasum": ""
+            },
+            "require": {
+                "contentful/core": "^3.0",
+                "contentful/rich-text": "^3.1",
+                "php": "^7.2|^8.0",
+                "psr/cache": "^1.0|^2.0",
+                "psr/log": "^1.1|^2.0|^3.0",
+                "symfony/cache": "^5.0|^6.0",
+                "symfony/console": "~2.7|~3.0|~4.0|^5.0|^6.0",
+                "symfony/filesystem": "~2.7|~3.0|~4.0|~5.0|^6.0"
+            },
+            "require-dev": {
+                "php-vcr/php-vcr": "^1.5",
+                "php-vcr/phpunit-testlistener-vcr": "3.0.0|^3.2",
+                "phpunit/phpunit": "^8.5",
+                "roave/backward-compatibility-check": "^3.0|^5.0|^6.1"
+            },
+            "bin": [
+                "bin/contentful"
+            ],
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "6.3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Contentful\\Delivery\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "SDK for the Contentful Content Delivery API",
+            "support": {
+                "issues": "https://github.com/contentful/contentful.php/issues",
+                "source": "https://github.com/contentful/contentful.php/tree/6.4.0"
+            },
+            "time": "2022-03-11T02:16:28+00:00"
+        },
+        {
+            "name": "contentful/contentful-bundle",
+            "version": "6.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/contentful/ContentfulBundle.git",
+                "reference": "5c41c99e3e2d006429fc45956c719c1d5cafecce"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/contentful/ContentfulBundle/zipball/5c41c99e3e2d006429fc45956c719c1d5cafecce",
+                "reference": "5c41c99e3e2d006429fc45956c719c1d5cafecce",
+                "shasum": ""
+            },
+            "require": {
+                "contentful/contentful": "^6.0",
+                "php": "^7.2|^8.0",
+                "symfony/framework-bundle": "^3.4|^4.0|^5.0"
+            },
+            "require-dev": {
+                "cache/array-adapter": "^1.0",
+                "monolog/monolog": "^2.0",
+                "phpunit/phpunit": "^8.5",
+                "twig/twig": "^3.0"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "4.1.0-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Contentful\\ContentfulBundle\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "A Symfony Bundle to integrate the Contentful CDA SDK",
+            "keywords": [
+                "cms",
+                "contentful",
+                "sdk",
+                "symfony"
+            ],
+            "support": {
+                "issues": "https://github.com/contentful/ContentfulBundle/issues",
+                "source": "https://github.com/contentful/ContentfulBundle/tree/6.2.0"
+            },
+            "time": "2021-03-26T04:21:23+00:00"
+        },
+        {
+            "name": "contentful/core",
+            "version": "3.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/contentful/contentful-core.php.git",
+                "reference": "0dc07975889e142731a4c3c241532a540920f820"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/contentful/contentful-core.php/zipball/0dc07975889e142731a4c3c241532a540920f820",
+                "reference": "0dc07975889e142731a4c3c241532a540920f820",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "guzzlehttp/guzzle": "^6.5|^7.0",
+                "guzzlehttp/psr7": "^1.6|^2.1.1",
+                "jean85/pretty-package-versions": "^1.5",
+                "php": "^7.2|^8.0",
+                "psr/http-message": "^1.0",
+                "psr/log": "^1.1|^2.0|^3.0"
+            },
+            "require-dev": {
+                "monolog/monolog": "^2.0",
+                "phpunit/phpunit": "^8.5",
+                "roave/backward-compatibility-check": "^3.0|^5.0|^6.1",
+                "symfony/finder": "^3.0|^4.0|^5.0|^6.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Contentful\\Core\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Foundation library for Contentful PHP SDKs",
+            "support": {
+                "issues": "https://github.com/contentful/contentful-core.php/issues",
+                "source": "https://github.com/contentful/contentful-core.php/tree/3.2.0"
+            },
+            "time": "2022-07-16T20:21:09+00:00"
+        },
+        {
+            "name": "contentful/rich-text",
+            "version": "3.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/contentful/rich-text.php.git",
+                "reference": "8ca0e6b1f1527c4f6b172f1d24abedf5823e766a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/contentful/rich-text.php/zipball/8ca0e6b1f1527c4f6b172f1d24abedf5823e766a",
+                "reference": "8ca0e6b1f1527c4f6b172f1d24abedf5823e766a",
+                "shasum": ""
+            },
+            "require": {
+                "contentful/core": "^3.0",
+                "ext-json": "*",
+                "php": "^7.2|^8.0"
+            },
+            "require-dev": {
+                "league/plates": "^3.3",
+                "phpunit/phpunit": "^8.5",
+                "symfony/finder": "^3.0|^4.0|^5.0",
+                "twig/twig": "^3.0"
+            },
+            "suggest": {
+                "league/plates": "For integration with the Plates templating engine",
+                "twig/twig": "For integration with the Twig templating engine"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.3.0-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Contentful\\RichText\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Utilities for the Contentful Rich Text",
+            "support": {
+                "issues": "https://github.com/contentful/rich-text.php/issues",
+                "source": "https://github.com/contentful/rich-text.php/tree/3.4.0"
+            },
+            "time": "2022-07-17T13:37:16+00:00"
+        },
+        {
             "name": "doctrine/annotations",
             "version": "2.0.2",
             "source": {
@@ -454,34 +803,32 @@
         },
         {
             "name": "doctrine/collections",
-            "version": "2.6.0",
+            "version": "1.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/collections.git",
-                "reference": "7713da39d8e237f28411d6a616a3dce5e20d5de2"
+                "reference": "2b44dd4cbca8b5744327de78bafef5945c7e7b5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/collections/zipball/7713da39d8e237f28411d6a616a3dce5e20d5de2",
-                "reference": "7713da39d8e237f28411d6a616a3dce5e20d5de2",
+                "url": "https://api.github.com/repos/doctrine/collections/zipball/2b44dd4cbca8b5744327de78bafef5945c7e7b5e",
+                "reference": "2b44dd4cbca8b5744327de78bafef5945c7e7b5e",
                 "shasum": ""
             },
             "require": {
-                "doctrine/deprecations": "^1",
-                "php": "^8.1",
-                "symfony/polyfill-php84": "^1.30"
+                "doctrine/deprecations": "^0.5.3 || ^1",
+                "php": "^7.1.3 || ^8.0"
             },
             "require-dev": {
-                "doctrine/coding-standard": "^14",
-                "ext-json": "*",
-                "phpstan/phpstan": "^2.1.30",
-                "phpstan/phpstan-phpunit": "^2.0.7",
-                "phpunit/phpunit": "^10.5.58 || ^11.5.42 || ^12.4"
+                "doctrine/coding-standard": "^9.0 || ^10.0",
+                "phpstan/phpstan": "^1.4.8",
+                "phpunit/phpunit": "^7.5 || ^8.5 || ^9.1.5",
+                "vimeo/psalm": "^4.22"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Doctrine\\Common\\Collections\\": "src"
+                    "Doctrine\\Common\\Collections\\": "lib/Doctrine/Common/Collections"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -520,23 +867,9 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/collections/issues",
-                "source": "https://github.com/doctrine/collections/tree/2.6.0"
+                "source": "https://github.com/doctrine/collections/tree/1.8.0"
             },
-            "funding": [
-                {
-                    "url": "https://www.doctrine-project.org/sponsorship.html",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://www.patreon.com/phpdoctrine",
-                    "type": "patreon"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/doctrine%2Fcollections",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-01-15T10:01:58+00:00"
+            "time": "2022-09-01T20:12:10+00:00"
         },
         {
             "name": "doctrine/common",
@@ -2428,30 +2761,356 @@
             "time": "2026-08-01T13:57:40+00:00"
         },
         {
-            "name": "jean85/pretty-package-versions",
-            "version": "2.1.1",
+            "name": "guzzlehttp/guzzle",
+            "version": "7.15.5",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Jean85/pretty-package-versions.git",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a"
+                "url": "https://github.com/guzzle/guzzle.git",
+                "reference": "ee80339fd9177ba44c49cdb653ff02a4d1106b9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Jean85/pretty-package-versions/zipball/4d7aa5dab42e2a76d99559706022885de0e18e1a",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ee80339fd9177ba44c49cdb653ff02a4d1106b9a",
+                "reference": "ee80339fd9177ba44c49cdb653ff02a4d1106b9a",
                 "shasum": ""
             },
             "require": {
-                "composer-runtime-api": "^2.1.0",
-                "php": "^7.4|^8.0"
+                "ext-json": "*",
+                "guzzlehttp/promises": "^2.5.3",
+                "guzzlehttp/psr7": "^2.13.1",
+                "php": "^7.2.5 || ^8.0",
+                "psr/http-client": "^1.0",
+                "symfony/deprecation-contracts": "^2.5 || ^3.0",
+                "symfony/polyfill-php80": "^1.25"
+            },
+            "provide": {
+                "psr/http-client-implementation": "1.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.2",
-                "jean85/composer-provided-replaced-stub-package": "^1.0",
-                "phpstan/phpstan": "^2.0",
-                "phpunit/phpunit": "^7.5|^8.5|^9.6",
-                "rector/rector": "^2.0",
-                "vimeo/psalm": "^4.3 || ^5.0"
+                "bamarni/composer-bin-plugin": "^1.8.2",
+                "ext-curl": "*",
+                "guzzle/client-integration-tests": "3.0.3",
+                "guzzlehttp/test-server": "^0.7",
+                "php-http/message-factory": "^1.1",
+                "phpunit/phpunit": "^8.5.52 || ^9.6.34",
+                "psr/log": "^1.1 || ^2.0 || ^3.0"
+            },
+            "suggest": {
+                "ext-curl": "Required for CURL handler support",
+                "ext-intl": "Required for Internationalized Domain Name (IDN) support",
+                "psr/log": "Required for using the Log middleware"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                }
+            },
+            "autoload": {
+                "files": [
+                    "src/functions_include.php"
+                ],
+                "psr-4": {
+                    "GuzzleHttp\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                },
+                {
+                    "name": "Michael Dowling",
+                    "email": "mtdowling@gmail.com",
+                    "homepage": "https://github.com/mtdowling"
+                },
+                {
+                    "name": "Jeremy Lindblom",
+                    "email": "jeremeamia@gmail.com",
+                    "homepage": "https://github.com/jeremeamia"
+                },
+                {
+                    "name": "George Mponos",
+                    "email": "gmponos@gmail.com",
+                    "homepage": "https://github.com/gmponos"
+                },
+                {
+                    "name": "Tobias Nyholm",
+                    "email": "tobias.nyholm@gmail.com",
+                    "homepage": "https://github.com/Nyholm"
+                },
+                {
+                    "name": "Márk Sági-Kazár",
+                    "email": "mark.sagikazar@gmail.com",
+                    "homepage": "https://github.com/sagikazarmark"
+                },
+                {
+                    "name": "Tobias Schultze",
+                    "email": "webmaster@tubo-world.de",
+                    "homepage": "https://github.com/Tobion"
+                }
+            ],
+            "description": "Guzzle is a PHP HTTP client library",
+            "keywords": [
+                "client",
+                "curl",
+                "framework",
+                "http",
+                "http client",
+                "psr-18",
+                "psr-7",
+                "rest",
+                "web service"
+            ],
+            "support": {
+                "issues": "https://github.com/guzzle/guzzle/issues",
+                "source": "https://github.com/guzzle/guzzle/tree/7.15.5"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/Nyholm",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/guzzlehttp/guzzle",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-24T09:21:06+00:00"
+        },
+        {
+            "name": "guzzlehttp/promises",
+            "version": "2.5.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/guzzle/promises.git",
+                "reference": "cde49999552d185d64715fe9c1f77a2aadd2f9f1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/cde49999552d185d64715fe9c1f77a2aadd2f9f1",
+                "reference": "cde49999552d185d64715fe9c1f77a2aadd2f9f1",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0",
+                "symfony/deprecation-contracts": "^2.5 || ^3.0"
+            },
+            "require-dev": {
+                "bamarni/composer-bin-plugin": "^1.8.2",
+                "phpunit/phpunit": "^8.5.52 || ^9.6.34"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "GuzzleHttp\\Promise\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                },
+                {
+                    "name": "Michael Dowling",
+                    "email": "mtdowling@gmail.com",
+                    "homepage": "https://github.com/mtdowling"
+                },
+                {
+                    "name": "Tobias Nyholm",
+                    "email": "tobias.nyholm@gmail.com",
+                    "homepage": "https://github.com/Nyholm"
+                },
+                {
+                    "name": "Tobias Schultze",
+                    "email": "webmaster@tubo-world.de",
+                    "homepage": "https://github.com/Tobion"
+                }
+            ],
+            "description": "Guzzle promises library",
+            "keywords": [
+                "promise"
+            ],
+            "support": {
+                "issues": "https://github.com/guzzle/promises/issues",
+                "source": "https://github.com/guzzle/promises/tree/2.5.3"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/Nyholm",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/guzzlehttp/promises",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-24T09:11:28+00:00"
+        },
+        {
+            "name": "guzzlehttp/psr7",
+            "version": "2.13.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/guzzle/psr7.git",
+                "reference": "95e7828100de18b4e269fb1703be530082d5166d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/95e7828100de18b4e269fb1703be530082d5166d",
+                "reference": "95e7828100de18b4e269fb1703be530082d5166d",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0",
+                "psr/http-factory": "^1.0",
+                "psr/http-message": "^1.1 || ^2.0",
+                "ralouphie/getallheaders": "^3.0",
+                "symfony/deprecation-contracts": "^2.5 || ^3.0",
+                "symfony/polyfill-php80": "^1.25"
+            },
+            "provide": {
+                "psr/http-factory-implementation": "1.0",
+                "psr/http-message-implementation": "1.0"
+            },
+            "require-dev": {
+                "bamarni/composer-bin-plugin": "^1.8.2",
+                "http-interop/http-factory-tests": "1.1.0",
+                "jshttp/mime-db": "1.54.0.1",
+                "phpunit/phpunit": "^8.5.52 || ^9.6.34"
+            },
+            "suggest": {
+                "laminas/laminas-httphandlerrunner": "Emit PSR-7 responses"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "GuzzleHttp\\Psr7\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                },
+                {
+                    "name": "Michael Dowling",
+                    "email": "mtdowling@gmail.com",
+                    "homepage": "https://github.com/mtdowling"
+                },
+                {
+                    "name": "George Mponos",
+                    "email": "gmponos@gmail.com",
+                    "homepage": "https://github.com/gmponos"
+                },
+                {
+                    "name": "Tobias Nyholm",
+                    "email": "tobias.nyholm@gmail.com",
+                    "homepage": "https://github.com/Nyholm"
+                },
+                {
+                    "name": "Márk Sági-Kazár",
+                    "email": "mark.sagikazar@gmail.com",
+                    "homepage": "https://github.com/sagikazarmark"
+                },
+                {
+                    "name": "Tobias Schultze",
+                    "email": "webmaster@tubo-world.de",
+                    "homepage": "https://github.com/Tobion"
+                },
+                {
+                    "name": "Márk Sági-Kazár",
+                    "email": "mark.sagikazar@gmail.com",
+                    "homepage": "https://sagikazarmark.hu"
+                }
+            ],
+            "description": "PSR-7 message implementation that also provides common utility methods",
+            "keywords": [
+                "http",
+                "message",
+                "psr-7",
+                "request",
+                "response",
+                "stream",
+                "uri",
+                "url"
+            ],
+            "support": {
+                "issues": "https://github.com/guzzle/psr7/issues",
+                "source": "https://github.com/guzzle/psr7/tree/2.13.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/Nyholm",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/guzzlehttp/psr7",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-24T09:13:11+00:00"
+        },
+        {
+            "name": "jean85/pretty-package-versions",
+            "version": "1.6.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Jean85/pretty-package-versions.git",
+                "reference": "1e0104b46f045868f11942aea058cd7186d6c303"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Jean85/pretty-package-versions/zipball/1e0104b46f045868f11942aea058cd7186d6c303",
+                "reference": "1e0104b46f045868f11942aea058cd7186d6c303",
+                "shasum": ""
+            },
+            "require": {
+                "composer/package-versions-deprecated": "^1.8.0",
+                "php": "^7.0|^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^6.0|^8.5|^9.2"
             },
             "type": "library",
             "extra": {
@@ -2474,7 +3133,7 @@
                     "email": "alessandro.lai85@gmail.com"
                 }
             ],
-            "description": "A library to get pretty versions strings of installed dependencies",
+            "description": "A wrapper for ocramius/package-versions to get pretty versions strings",
             "keywords": [
                 "composer",
                 "package",
@@ -2483,9 +3142,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Jean85/pretty-package-versions/issues",
-                "source": "https://github.com/Jean85/pretty-package-versions/tree/2.1.1"
+                "source": "https://github.com/Jean85/pretty-package-versions/tree/1.6.0"
             },
-            "time": "2025-03-19T14:43:43+00:00"
+            "time": "2021-02-04T16:20:16+00:00"
         },
         {
             "name": "knplabs/knp-menu",
@@ -2926,81 +3585,144 @@
             "time": "2023-02-15T13:23:25+00:00"
         },
         {
-            "name": "netgen/layouts-core",
-            "version": "1.4.13",
+            "name": "netgen/layouts-contentful",
+            "version": "1.3.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/netgen-layouts/layouts-core.git",
-                "reference": "fbcfc3c04f5871e205ab68d436c2e222796141e5"
+                "url": "https://github.com/netgen-layouts/layouts-contentful.git",
+                "reference": "e5d608c47ef548308f8c6af95643339705acb09d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/netgen-layouts/layouts-core/zipball/fbcfc3c04f5871e205ab68d436c2e222796141e5",
-                "reference": "fbcfc3c04f5871e205ab68d436c2e222796141e5",
+                "url": "https://api.github.com/repos/netgen-layouts/layouts-contentful/zipball/e5d608c47ef548308f8c6af95643339705acb09d",
+                "reference": "e5d608c47ef548308f8c6af95643339705acb09d",
                 "shasum": ""
             },
             "require": {
-                "doctrine/collections": "^1.8 || ^2.1",
-                "doctrine/dbal": "^2.13 || ^3.5",
-                "doctrine/doctrine-bundle": "^1.12 || ^2.7",
-                "doctrine/doctrine-migrations-bundle": "^2.2 || ^3.2",
-                "egulias/email-validator": "^2.1.25 || ^3.2",
+                "aptoma/twig-markdown": "^3.4",
+                "contentful/contentful-bundle": "^6.2",
+                "doctrine/orm": "^2.8",
+                "erusev/parsedown": "^1.7",
+                "netgen/layouts-core": "~1.3.0",
+                "symfony-cmf/routing-bundle": "^2.5"
+            },
+            "require-dev": {
+                "matthiasnoback/symfony-dependency-injection-test": "^4.2",
+                "netgen/layouts-coding-standard": "^2.0",
+                "phpstan/phpstan": "^1.1",
+                "phpstan/phpstan-doctrine": "^1.0",
+                "phpstan/phpstan-phpunit": "^1.0",
+                "phpstan/phpstan-strict-rules": "^1.0",
+                "phpstan/phpstan-symfony": "^1.0",
+                "phpunit/phpunit": "^9.5",
+                "symfony/phpunit-bridge": "^5.2",
+                "symfony/var-dumper": "^5.2",
+                "vimeo/psalm": "^4.7"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Netgen\\Layouts\\Contentful\\": "lib/",
+                    "Netgen\\Bundle\\LayoutsContentfulBundle\\": "bundle/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Netgen",
+                    "homepage": "https://netgen.io"
+                }
+            ],
+            "description": "Netgen Layouts & Contentful integration",
+            "support": {
+                "issues": "https://github.com/netgen-layouts/layouts-contentful/issues",
+                "source": "https://github.com/netgen-layouts/layouts-contentful/tree/1.3.3"
+            },
+            "time": "2022-10-28T08:14:22+00:00"
+        },
+        {
+            "name": "netgen/layouts-core",
+            "version": "1.3.8",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/netgen-layouts/layouts-core.git",
+                "reference": "6923afdf95ee862dbf97b04627857f26b322ff55"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/netgen-layouts/layouts-core/zipball/6923afdf95ee862dbf97b04627857f26b322ff55",
+                "reference": "6923afdf95ee862dbf97b04627857f26b322ff55",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/collections": "^1.6",
+                "doctrine/dbal": "^2.13 || ^3.1",
+                "doctrine/doctrine-bundle": "^1.12 || ^2.3",
+                "doctrine/doctrine-migrations-bundle": "^2.2 || ^3.0",
+                "egulias/email-validator": "^2.1.25 || ^3.1",
                 "emodric/twig-package-versions": "^1.1",
                 "ext-intl": "*",
                 "ext-mbstring": "*",
-                "ezyang/htmlpurifier": "^4.16",
-                "friendsofsymfony/http-cache-bundle": "^1.3.16 || ^2.11",
+                "ezyang/htmlpurifier": "^4.13",
+                "friendsofsymfony/http-cache-bundle": "^1.3.16 || ^2.10",
                 "jean85/pretty-package-versions": "^1.6 || ^2.0",
-                "knplabs/knp-menu-bundle": "^2.3 || ^3.2",
-                "netgen/content-browser": "^1.4",
-                "netgen/layouts-ui": "~1.4.0",
+                "knplabs/knp-menu-bundle": "^2.3 || ^3.1",
+                "netgen/content-browser": "^1.3",
+                "netgen/layouts-ui": "~1.3.0",
                 "nikolaposa/version": "^4.1",
-                "pagerfanta/pagerfanta": "^2.7 || ^3.6",
-                "php": "^7.4 || ^8.1",
-                "ramsey/uuid": "^3.9 || ^4.2",
-                "sensio/framework-extra-bundle": "^5.4 || ^6.2",
-                "swaggest/json-schema": "^0.12.41",
-                "symfony/asset": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/config": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/console": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/dependency-injection": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/deprecation-contracts": "^2.5 || ^3.2",
-                "symfony/doctrine-bridge": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/event-dispatcher": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/expression-language": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/form": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/framework-bundle": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/http-client": "^5.4 || ^6.4",
-                "symfony/http-foundation": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/http-kernel": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/intl": "^3.4.47 || ^5.4 || ^6.4",
+                "pagerfanta/pagerfanta": "^2.7 || ^3.1",
+                "php": "^7.4 || ^8.0",
+                "ramsey/uuid": "^3.9 || ^4.1",
+                "sensio/framework-extra-bundle": "^5.4 || ^6.1",
+                "swaggest/json-schema": "^0.12.31",
+                "symfony/asset": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/config": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/console": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/dependency-injection": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/deprecation-contracts": "^2.5 || ^3.0",
+                "symfony/doctrine-bridge": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/event-dispatcher": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/expression-language": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/form": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/framework-bundle": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/http-client": "^4.4 || ^5.2",
+                "symfony/http-foundation": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/http-kernel": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/intl": "^3.4.47 || ^4.4 || ^5.2",
                 "symfony/monolog-bundle": "^3.6",
-                "symfony/options-resolver": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/polyfill-php80": "^1.27",
-                "symfony/property-access": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/routing": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/security-bundle": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/security-core": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/security-csrf": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/serializer": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/string": "^5.4 || ^6.4",
-                "symfony/translation": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/twig-bridge": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/twig-bundle": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/validator": "^3.4.47 || ^5.4 || ^6.4",
-                "symfony/yaml": "^3.4.47 || ^5.4 || ^6.4",
-                "twig/twig": "^2.15 || ^3.9",
+                "symfony/options-resolver": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/polyfill-php80": "^1.22",
+                "symfony/property-access": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/routing": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/security-bundle": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/security-core": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/security-csrf": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/serializer": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/string": "^5.2",
+                "symfony/translation": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/twig-bridge": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/twig-bundle": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/validator": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/yaml": "^3.4.47 || ^4.4 || ^5.2",
+                "twig/twig": "^2.14 || ^3.3",
                 "xemlock/htmlpurifier-html5": ">=0.1.11, <1.0"
             },
             "conflict": {
-                "composer/package-versions-deprecated": "<1.11.99",
                 "ocramius/proxy-manager": "<2.1",
                 "symfony/proxy-manager-bridge": "<3.4.47"
             },
             "require-dev": {
                 "behat/behat": "^3.7",
-                "behat/mink": "^1.9",
-                "behat/mink-selenium2-driver": "^1.6",
+                "behat/mink": "^1.8",
+                "behat/mink-selenium2-driver": "^1.4",
                 "coduo/php-matcher": "^3.2 || ^6.0",
                 "friends-of-behat/mink-browserkit-driver": "^1.3",
                 "friends-of-behat/mink-extension": "^2.5",
@@ -3008,26 +3730,27 @@
                 "friends-of-behat/suite-settings-extension": "^1.0",
                 "friends-of-behat/symfony-extension": "^2.1@beta",
                 "friends-of-behat/variadic-extension": "^1.3",
-                "lchrusciel/api-test-case": "^4.1 || ^5.2",
-                "matthiasnoback/symfony-config-test": "^4.2 || ^5.0",
-                "matthiasnoback/symfony-dependency-injection-test": "^4.2 || ^5.0",
-                "netgen/layouts-coding-standard": "^2.0",
-                "netgen/layouts-standard": "~1.4.0",
-                "phpstan/phpstan": "^2.1",
-                "phpstan/phpstan-phpunit": "^2.0",
-                "phpstan/phpstan-strict-rules": "^2.0",
-                "phpstan/phpstan-symfony": "^2.0",
-                "phpunit/phpunit": "^8.5 || ^9.6 || ^10.1",
-                "sebastian/diff": "^3.0 || ^4.0 || ^5.0",
-                "symfony/phpunit-bridge": "^6.4",
-                "symfony/runtime": "^5.4 || ^6.4",
-                "symfony/var-dumper": "^3.4.47 || ^5.4 || ^6.4",
-                "webmozart/assert": "^1.11"
+                "lchrusciel/api-test-case": "^4.1 || ^5.1",
+                "matthiasnoback/symfony-config-test": "^4.2",
+                "matthiasnoback/symfony-dependency-injection-test": "^4.2",
+                "netgen/layouts-coding-standard": "^1.0 || ^2.0",
+                "netgen/layouts-standard": "~1.3.0",
+                "phpstan/phpstan": "^1.0",
+                "phpstan/phpstan-phpunit": "^1.0",
+                "phpstan/phpstan-strict-rules": "^1.0",
+                "phpstan/phpstan-symfony": "^1.0",
+                "phpunit/phpunit": "^8.5 || ^9.5",
+                "sebastian/diff": "^3.0 || ^4.0",
+                "symfony/dotenv": "^3.4.47 || ^4.4 || ^5.2",
+                "symfony/phpunit-bridge": "^5.2",
+                "symfony/var-dumper": "^3.4.47 || ^4.4 || ^5.2",
+                "vimeo/psalm": "^4.7",
+                "webmozart/assert": "^1.10"
             },
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.4.x-dev"
+                    "dev-master": "1.3.x-dev"
                 }
             },
             "autoload": {
@@ -3052,42 +3775,42 @@
             "description": "Netgen Layouts enables you to build and manage complex web pages in a simpler way and with less coding. This is the core of Netgen Layouts, its heart and soul.",
             "support": {
                 "issues": "https://github.com/netgen-layouts/layouts-core/issues",
-                "source": "https://github.com/netgen-layouts/layouts-core/tree/1.4.13"
+                "source": "https://github.com/netgen-layouts/layouts-core/tree/1.3.8"
             },
-            "time": "2025-12-17T08:49:11+00:00"
+            "time": "2023-01-05T14:32:57+00:00"
         },
         {
             "name": "netgen/layouts-standard",
-            "version": "1.4.3",
+            "version": "1.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/netgen-layouts/layouts-standard.git",
-                "reference": "a02c64e38d1713abca5b57b90e180ab709ae2fb3"
+                "reference": "59ca853c2a03fcb6f43255d7b7b25686c523fded"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/netgen-layouts/layouts-standard/zipball/a02c64e38d1713abca5b57b90e180ab709ae2fb3",
-                "reference": "a02c64e38d1713abca5b57b90e180ab709ae2fb3",
+                "url": "https://api.github.com/repos/netgen-layouts/layouts-standard/zipball/59ca853c2a03fcb6f43255d7b7b25686c523fded",
+                "reference": "59ca853c2a03fcb6f43255d7b7b25686c523fded",
                 "shasum": ""
             },
             "require": {
                 "erusev/parsedown": "^1.7",
-                "netgen/layouts-core": "~1.4.6"
+                "netgen/layouts-core": "~1.3.0"
             },
             "require-dev": {
-                "netgen/layouts-coding-standard": "^2.0",
-                "phpstan/phpstan": "^1.9",
-                "phpstan/phpstan-phpunit": "^1.3",
-                "phpstan/phpstan-strict-rules": "^1.4",
-                "phpunit/phpunit": "^9.6 || ^10.1",
-                "symfony/phpunit-bridge": "^6.2",
-                "symfony/var-dumper": "^3.4 || ^5.4 || ^6.2",
-                "vimeo/psalm": "^4.30 || ^5.4"
+                "netgen/layouts-coding-standard": "^1.0 || ^2.0",
+                "phpstan/phpstan": "^1.1",
+                "phpstan/phpstan-phpunit": "^1.0",
+                "phpstan/phpstan-strict-rules": "^1.0",
+                "phpunit/phpunit": "^9.5",
+                "symfony/phpunit-bridge": "^5.2",
+                "symfony/var-dumper": "^3.4 || ^4.4 || ^5.2",
+                "vimeo/psalm": "^4.7"
             },
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.4.x-dev"
+                    "dev-master": "1.3.x-dev"
                 }
             },
             "autoload": {
@@ -3109,26 +3832,26 @@
             "description": "Netgen Layouts enables you to build and manage complex web pages in a simpler way and with less coding. This package provides a set of most used blocks and layouts for Netgen Layouts for building rich content websites.",
             "support": {
                 "issues": "https://github.com/netgen-layouts/layouts-standard/issues",
-                "source": "https://github.com/netgen-layouts/layouts-standard/tree/1.4.3"
+                "source": "https://github.com/netgen-layouts/layouts-standard/tree/1.3.1"
             },
-            "time": "2023-11-10T14:19:45+00:00"
+            "time": "2022-10-05T12:45:29+00:00"
         },
         {
             "name": "netgen/layouts-ui",
-            "version": "1.4.5",
+            "version": "1.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/netgen-layouts/layouts-ui.git",
-                "reference": "b15ba6130c6ef8364bb702892995dacec806ca0d"
+                "reference": "5a33499a601f0e18282b5f7fed5d192ad503681b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/netgen-layouts/layouts-ui/zipball/b15ba6130c6ef8364bb702892995dacec806ca0d",
-                "reference": "b15ba6130c6ef8364bb702892995dacec806ca0d",
+                "url": "https://api.github.com/repos/netgen-layouts/layouts-ui/zipball/5a33499a601f0e18282b5f7fed5d192ad503681b",
+                "reference": "5a33499a601f0e18282b5f7fed5d192ad503681b",
                 "shasum": ""
             },
             "require": {
-                "netgen/content-browser-ui": "^1.4"
+                "netgen/content-browser-ui": "^1.3"
             },
             "require-dev": {
                 "netgen/layouts-coding-standard": "^2.0"
@@ -3136,7 +3859,7 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.4.x-dev"
+                    "dev-master": "1.3.x-dev"
                 }
             },
             "autoload": {
@@ -3161,9 +3884,9 @@
             "description": "Netgen Layouts user interface",
             "support": {
                 "issues": "https://github.com/netgen-layouts/layouts-ui/issues",
-                "source": "https://github.com/netgen-layouts/layouts-ui/tree/1.4.5"
+                "source": "https://github.com/netgen-layouts/layouts-ui/tree/1.3.2"
             },
-            "time": "2024-04-29T11:36:42+00:00"
+            "time": "2022-10-26T15:23:04+00:00"
         },
         {
             "name": "nikolaposa/version",
@@ -4060,16 +4783,16 @@
         },
         {
             "name": "psr/http-message",
-            "version": "2.0",
+            "version": "1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/http-message.git",
-                "reference": "402d35bcb92c70c026d1a6a9883f06b2ead23d71"
+                "reference": "cb6ce4845ce34a8ad9e68117c10ee90a29919eba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/http-message/zipball/402d35bcb92c70c026d1a6a9883f06b2ead23d71",
-                "reference": "402d35bcb92c70c026d1a6a9883f06b2ead23d71",
+                "url": "https://api.github.com/repos/php-fig/http-message/zipball/cb6ce4845ce34a8ad9e68117c10ee90a29919eba",
+                "reference": "cb6ce4845ce34a8ad9e68117c10ee90a29919eba",
                 "shasum": ""
             },
             "require": {
@@ -4078,7 +4801,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "2.0.x-dev"
+                    "dev-master": "1.1.x-dev"
                 }
             },
             "autoload": {
@@ -4093,7 +4816,7 @@
             "authors": [
                 {
                     "name": "PHP-FIG",
-                    "homepage": "https://www.php-fig.org/"
+                    "homepage": "http://www.php-fig.org/"
                 }
             ],
             "description": "Common interface for HTTP messages",
@@ -4107,9 +4830,9 @@
                 "response"
             ],
             "support": {
-                "source": "https://github.com/php-fig/http-message/tree/2.0"
+                "source": "https://github.com/php-fig/http-message/tree/1.1"
             },
-            "time": "2023-04-04T09:54:51+00:00"
+            "time": "2023-04-04T09:50:52+00:00"
         },
         {
             "name": "psr/log",
@@ -4160,6 +4883,50 @@
                 "source": "https://github.com/php-fig/log/tree/2.0.0"
             },
             "time": "2021-07-14T16:41:46+00:00"
+        },
+        {
+            "name": "ralouphie/getallheaders",
+            "version": "3.0.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ralouphie/getallheaders.git",
+                "reference": "120b605dfeb996808c31b6477290a714d356e822"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ralouphie/getallheaders/zipball/120b605dfeb996808c31b6477290a714d356e822",
+                "reference": "120b605dfeb996808c31b6477290a714d356e822",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6"
+            },
+            "require-dev": {
+                "php-coveralls/php-coveralls": "^2.1",
+                "phpunit/phpunit": "^5 || ^6.5"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/getallheaders.php"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ralph Khattar",
+                    "email": "ralph.khattar@gmail.com"
+                }
+            ],
+            "description": "A polyfill for getallheaders.",
+            "support": {
+                "issues": "https://github.com/ralouphie/getallheaders/issues",
+                "source": "https://github.com/ralouphie/getallheaders/tree/develop"
+            },
+            "time": "2019-03-08T08:55:37+00:00"
         },
         {
             "name": "ramsey/collection",
@@ -4567,6 +5334,152 @@
                 "source": "https://github.com/swaggest/php-json-schema/tree/v0.12.43"
             },
             "time": "2024-12-22T21:18:27+00:00"
+        },
+        {
+            "name": "symfony-cmf/routing",
+            "version": "2.3.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony-cmf/Routing.git",
+                "reference": "bbcdf2f6301d740454ba9ebb8adaefd436c36a6b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony-cmf/Routing/zipball/bbcdf2f6301d740454ba9ebb8adaefd436c36a6b",
+                "reference": "bbcdf2f6301d740454ba9ebb8adaefd436c36a6b",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.2 || ^8.0",
+                "psr/log": "^1.0 || ^2.0 || ^3.0",
+                "symfony/http-kernel": "^4.4 || ^5.0",
+                "symfony/routing": "^4.4 || ^5.0"
+            },
+            "require-dev": {
+                "symfony-cmf/testing": "^3@dev",
+                "symfony/config": "^4.4 || ^5.0",
+                "symfony/dependency-injection": "^4.4 || ^5.0",
+                "symfony/event-dispatcher": "^4.4 || ^5.0",
+                "symfony/phpunit-bridge": "^5.0"
+            },
+            "suggest": {
+                "symfony/event-dispatcher": "DynamicRouter can optionally trigger an event at the start of matching. Minimal version (^4.4 || ^5.0)"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Cmf\\Component\\Routing\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Symfony CMF Community",
+                    "homepage": "https://github.com/symfony-cmf/Routing/contributors"
+                }
+            ],
+            "description": "Extends the Symfony routing component for dynamic routes and chaining several routers",
+            "homepage": "http://cmf.symfony.com",
+            "keywords": [
+                "database",
+                "routing"
+            ],
+            "support": {
+                "issues": "https://github.com/symfony-cmf/Routing/issues",
+                "source": "https://github.com/symfony-cmf/Routing/tree/2.3.4"
+            },
+            "time": "2021-11-08T16:33:10+00:00"
+        },
+        {
+            "name": "symfony-cmf/routing-bundle",
+            "version": "2.5.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony-cmf/routing-bundle.git",
+                "reference": "e9c3dfb9815b68b7f95d18308ca036cccadd4739"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony-cmf/routing-bundle/zipball/e9c3dfb9815b68b7f95d18308ca036cccadd4739",
+                "reference": "e9c3dfb9815b68b7f95d18308ca036cccadd4739",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.4 || ^8.0",
+                "symfony-cmf/routing": "^2.3.0",
+                "symfony/framework-bundle": "^4.4 || ^5.0"
+            },
+            "conflict": {
+                "doctrine/common": "<2.10.0",
+                "doctrine/persistence": "<1.3.0",
+                "doctrine/phpcr-odm": "<1.4",
+                "phpunit/phpunit": "<6"
+            },
+            "require-dev": {
+                "doctrine/data-fixtures": "^1.0.0",
+                "doctrine/doctrine-bundle": "^2.0",
+                "doctrine/orm": "^2.5",
+                "doctrine/phpcr-bundle": "^2.3",
+                "doctrine/phpcr-odm": "^1.4|^2.0",
+                "jackalope/jackalope-doctrine-dbal": "^1.3",
+                "matthiasnoback/symfony-config-test": "^4.1.0",
+                "matthiasnoback/symfony-dependency-injection-test": "^4.1.0",
+                "symfony-cmf/testing": "^4.0",
+                "symfony/form": "^4.4 || ^5.0",
+                "symfony/monolog-bundle": "^3.5",
+                "symfony/phpunit-bridge": "^5.0",
+                "symfony/security-bundle": "^4.4 || ^5.0",
+                "symfony/serializer": "^4.4 || ^5.0",
+                "symfony/translation": "^4.4 || ^5.0",
+                "symfony/twig-bundle": "^4.4 || ^5.0",
+                "symfony/validator": "^4.4 || ^5.0",
+                "twig/twig": "^2.4.4 || ^3.0"
+            },
+            "suggest": {
+                "doctrine/orm": "To enable support for the ORM entities (^2.5)",
+                "doctrine/phpcr-bundle": "To enable support for the PHPCR ODM documents",
+                "doctrine/phpcr-odm": "To enable support for the PHPCR ODM documents (^1.4)"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Cmf\\Bundle\\RoutingBundle\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Symfony CMF Community",
+                    "homepage": "https://github.com/symfony-cmf/RoutingBundle/contributors"
+                }
+            ],
+            "description": "Symfony RoutingBundle",
+            "homepage": "http://cmf.symfony.com",
+            "keywords": [
+                "database",
+                "routing"
+            ],
+            "support": {
+                "issues": "https://github.com/symfony-cmf/routing-bundle/issues",
+                "source": "https://github.com/symfony-cmf/routing-bundle/tree/2.5.1"
+            },
+            "time": "2021-09-15T09:54:36+00:00"
         },
         {
             "name": "symfony/asset",
@@ -7635,86 +8548,6 @@
             "time": "2026-05-26T12:45:58+00:00"
         },
         {
-            "name": "symfony/polyfill-php84",
-            "version": "v1.38.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/polyfill-php84.git",
-                "reference": "f4e1dfaee5b74aba5964fe1fd4dfc7ba5e3085fa"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php84/zipball/f4e1dfaee5b74aba5964fe1fd4dfc7ba5e3085fa",
-                "reference": "f4e1dfaee5b74aba5964fe1fd4dfc7ba5e3085fa",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=7.2"
-            },
-            "type": "library",
-            "extra": {
-                "thanks": {
-                    "url": "https://github.com/symfony/polyfill",
-                    "name": "symfony/polyfill"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "bootstrap.php"
-                ],
-                "psr-4": {
-                    "Symfony\\Polyfill\\Php84\\": ""
-                },
-                "classmap": [
-                    "Resources/stubs"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Nicolas Grekas",
-                    "email": "p@tchwork.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Symfony polyfill backporting some PHP 8.4+ features to lower PHP versions",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "compatibility",
-                "polyfill",
-                "portable",
-                "shim"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/polyfill-php84/tree/v1.38.1"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-05-26T12:51:13+00:00"
-        },
-        {
             "name": "symfony/polyfill-uuid",
             "version": "v1.37.0",
             "source": {
@@ -9906,16 +10739,16 @@
         },
         {
             "name": "symfony/var-exporter",
-            "version": "v6.4.44",
+            "version": "v6.4.45",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-exporter.git",
-                "reference": "6e13ff96f54498f86188833832e298ea1dc48ae1"
+                "reference": "a4e458999ee554a667cd19227f0b97a751bd61e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/6e13ff96f54498f86188833832e298ea1dc48ae1",
-                "reference": "6e13ff96f54498f86188833832e298ea1dc48ae1",
+                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/a4e458999ee554a667cd19227f0b97a751bd61e6",
+                "reference": "a4e458999ee554a667cd19227f0b97a751bd61e6",
                 "shasum": ""
             },
             "require": {
@@ -9963,7 +10796,7 @@
                 "serialize"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-exporter/tree/v6.4.44"
+                "source": "https://github.com/symfony/var-exporter/tree/v6.4.45"
             },
             "funding": [
                 {
@@ -9983,7 +10816,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-29T16:40:20+00:00"
+            "time": "2026-08-23T09:39:49+00:00"
         },
         {
             "name": "symfony/webpack-encore-bundle",

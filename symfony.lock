@@ -2,6 +2,18 @@
     "babdev/pagerfanta-bundle": {
         "version": "v3.7.0"
     },
+    "contentful/contentful-bundle": {
+        "version": "6.2",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "4.0",
+            "ref": "f0b3ffcd60bb909b43a893aec66740c17373c13c"
+        },
+        "files": [
+            "config/packages/contentful.yaml"
+        ]
+    },
     "doctrine/annotations": {
         "version": "1.13",
         "recipe": {
@@ -92,6 +104,9 @@
     "netgen/content-browser-ui": {
         "version": "1.4.1"
     },
+    "netgen/layouts-contentful": {
+        "version": "1.3.3"
+    },
     "netgen/layouts-core": {
         "version": "1.4",
         "recipe": {
@@ -157,6 +172,9 @@
         "files": [
             "config/packages/stof_doctrine_extensions.yaml"
         ]
+    },
+    "symfony-cmf/routing-bundle": {
+        "version": "2.5.1"
     },
     "symfony/cache": {
         "version": "v5.4.11"
