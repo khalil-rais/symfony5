@@ -3,6 +3,8 @@ namespace App\ContentBrowser;
 
 use App\Entity\Recipe;
 use Netgen\ContentBrowser\Backend\BackendInterface;
+use Netgen\ContentBrowser\Backend\SearchQuery;
+use Netgen\ContentBrowser\Backend\SearchResultInterface;
 use Netgen\ContentBrowser\Item\ItemInterface;
 use Netgen\ContentBrowser\Item\LocationInterface;
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
@@ -30,7 +32,7 @@ class RecipeBrowserBackend implements BackendInterface{
 
     public function loadItem($value): ItemInterface
     {
-        // TODO: Implement loadItem() method.
+        return new RecipeBrowserItem($this->recipeRepository->find($value));
     }
 
     public function getSubLocations(LocationInterface $location): iterable
@@ -83,7 +85,7 @@ class RecipeBrowserBackend implements BackendInterface{
             ->getSingleScalarResult();
     }
 
-    public function searchItems(SearchQuery $searchQuery)
+    public function searchItems(SearchQuery $searchQuery): SearchResultInterface
     {
         $recipes = $this->recipeRepository
             ->createQueryBuilderOrderedByNewest($searchQuery->getSearchText())
@@ -94,9 +96,9 @@ class RecipeBrowserBackend implements BackendInterface{
         return new RecipeBrowserSearchResults($recipes);
     }
 
-    public function searchItemsCount(SearchQuery $searchQuery)
+    public function searchItemsCount(SearchQuery $searchQuery): int
     {
-        return $this->recipeRepository
+        return (int) $this->recipeRepository
             ->createQueryBuilderOrderedByNewest($searchQuery->getSearchText())
             ->select('COUNT(recipe.id)')
             ->getQuery()
