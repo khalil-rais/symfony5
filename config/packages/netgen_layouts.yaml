@@ -28,6 +28,9 @@ netgen_layouts:
             item\value_type: 'doctrine_recipe'
         contentful_entry/skill:
           template: '@nglayouts/item/contentful_entry/skill.html.twig'
+          match:
+            item\value_type: 'contentful_entry'
+            contentful\content_type: 'skill'
       ajax:
         # this key is not important
         latest_recipes_default:
