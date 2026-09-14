@@ -42,3 +42,9 @@ netgen_layouts:
           template: 'nglayouts/frontend/recipe_item.html.twig'
           match:
             item\value_type: 'doctrine_recipe'
+  block_definitions:
+    list:
+      view_types:
+        one_by_two:
+          name: 1x2 Featured Grid
+          
