@@ -11,6 +11,13 @@ netgen_layouts:
       name: 'Latest Recipes'
 
   view:
+    block_view:
+      default:
+        list/one_by_two:
+          template: '@nglayouts/block/list/one_by_two_list.html.twig'
+          match:
+            block\definition: list
+            block\view_type: one_by_two
     item_view:
       # app = admin
       app:
@@ -52,4 +59,3 @@ netgen_layouts:
       view_types:
         one_by_two:
           name: 1x2 Featured Grid
-
